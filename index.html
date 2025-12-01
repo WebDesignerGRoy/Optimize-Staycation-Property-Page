@@ -1,0 +1,2217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunny Harbour Stay — Staycation near Waterfront | Coastal Escapes</title>
+    <meta name="description" content="Your perfect weekend escape in Sunny Harbour. 2BR, 1 Bath, 6 Guests. 5 min from waterfront & cafes. Instant confirmation & free cancellation.">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Sunny Harbour Stay — Staycation near Waterfront">
+    <meta property="og:description" content="Your perfect weekend escape in Sunny Harbour. 2BR, 1 Bath, 6 Guests. 5 min from waterfront & cafes.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:url" content="https://example.com/stays/sunny-harbour/sunny-harbour-stay">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sunny Harbour Stay — Staycation near Waterfront">
+    <meta name="twitter:description" content="Your perfect weekend escape in Sunny Harbour. 2BR, 1 Bath, 6 Guests.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LodgingBusiness",
+      "name": "Sunny Harbour Stay",
+      "description": "Your perfect weekend escape in Sunny Harbour. 2BR, 1 Bath, 6 Guests.",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Harbour View Dr",
+        "addressLocality": "Sunny Harbour",
+        "addressRegion": "CA",
+        "postalCode": "90210",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "124"
+      },
+      "priceRange": "$$",
+      "telephone": "+1-555-123-4567",
+      "url": "https://example.com/stays/sunny-harbour/sunny-harbour-stay"
+    }
+    </script>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏖️</text></svg>">
+    
+    <!-- CSS -->
+    <style>
+        /* CSS Variables for Design System */
+        :root {
+            --primary: #FFC107;
+            --primary-dark: #FFA000;
+            --secondary: #00838F;
+            --background: #FFFBF0;
+            --surface: #FFFFFF;
+            --text-primary: #333333;
+            --text-secondary: #666666;
+            --text-light: #999999;
+            --border: #EEEEEE;
+            --shadow: rgba(0, 0, 0, 0.1);
+            --radius: 12px;
+            --transition: all 0.3s ease;
+            
+            /* Typography */
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Open Sans', sans-serif;
+            
+            /* Spacing */
+            --spacing-xs: 8px;
+            --spacing-sm: 16px;
+            --spacing-md: 24px;
+            --spacing-lg: 32px;
+            --spacing-xl: 48px;
+            --spacing-xxl: 64px;
+        }
+        
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            color: var(--text-primary);
+            background-color: var(--background);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        h1 {
+            font-size: 2rem;
+        }
+        
+        h2 {
+            font-size: 1.75rem;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+        }
+        
+        p {
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        a {
+            color: var(--secondary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: var(--spacing-sm) var(--spacing-md);
+            background-color: var(--primary);
+            color: var(--text-primary);
+            border: none;
+            border-radius: var(--radius);
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            text-align: center;
+            transition: var(--transition);
+            box-shadow: 0 4px 6px var(--shadow);
+        }
+        
+        .btn:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px var(--shadow);
+            text-decoration: none;
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--secondary);
+            border: 2px solid var(--secondary);
+            box-shadow: none;
+        }
+        
+        .btn-secondary:hover {
+            background-color: var(--secondary);
+            color: white;
+        }
+        
+        .btn-block {
+            display: block;
+            width: 100%;
+        }
+        
+        .card {
+            background-color: var(--surface);
+            border-radius: var(--radius);
+            box-shadow: 0 4px 12px var(--shadow);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 16px var(--shadow);
+        }
+        
+        .section {
+            padding: var(--spacing-xl) 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .text-center {
+            text-align: center;
+        }
+        
+        .text-primary {
+            color: var(--primary);
+        }
+        
+        .text-secondary {
+            color: var(--secondary);
+        }
+        
+        .badge {
+            display: inline-block;
+            padding: 4px 8px;
+            background-color: var(--primary);
+            color: var(--text-primary);
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+        
+        .badge-secondary {
+            background-color: var(--secondary);
+            color: white;
+        }
+        
+        /* Header */
+        header {
+            background-color: var(--surface);
+            box-shadow: 0 2px 10px var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--spacing-sm) 0;
+        }
+        
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+        
+        .nav-links {
+            display: none;
+        }
+        
+        .nav-links a {
+            margin-left: var(--spacing-md);
+            font-weight: 600;
+        }
+        
+        .header-actions {
+            display: flex;
+            align-items: center;
+        }
+        
+        .language-toggle {
+            background: none;
+            border: none;
+            font-weight: 600;
+            cursor: pointer;
+            margin-right: var(--spacing-md);
+        }
+        
+        .sign-in-btn {
+            background: none;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            padding: 6px 12px;
+            border-radius: var(--radius);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .sign-in-btn:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .mobile-menu-btn {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: block;
+        }
+        
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 70vh;
+            min-height: 500px;
+            overflow: hidden;
+            border-radius: 0 0 var(--radius) var(--radius);
+        }
+        
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            filter: brightness(0.8);
+            z-index: -1;
+        }
+        
+        .hero-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: var(--spacing-xl) var(--spacing-md);
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            color: white;
+            text-align: center;
+        }
+        
+        .hero-title {
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-sm);
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .hero-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: var(--spacing-lg);
+            text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+        }
+        
+        .booking-module {
+            background-color: white;
+            border-radius: var(--radius);
+            padding: var(--spacing-md);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .booking-form {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-sm);
+        }
+        
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .form-group label {
+            font-weight: 600;
+            margin-bottom: 4px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        
+        .form-control {
+            padding: 10px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+        }
+        
+        .form-row {
+            display: flex;
+            gap: var(--spacing-sm);
+        }
+        
+        .trust-indicators {
+            display: flex;
+            justify-content: center;
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-md);
+            font-size: 0.9rem;
+        }
+        
+        .trust-indicator {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        
+        .trust-indicator i {
+            color: var(--primary);
+        }
+        
+        /* Key Metrics */
+        .metrics-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-lg);
+        }
+        
+        .metric-card {
+            background-color: var(--surface);
+            border-radius: var(--radius);
+            padding: var(--spacing-md);
+            text-align: center;
+            box-shadow: 0 2px 8px var(--shadow);
+        }
+        
+        .metric-value {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 4px;
+        }
+        
+        .metric-label {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+        
+        /* Pricing & Availability */
+        .pricing-container {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-md);
+        }
+        
+        .price-display {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: var(--surface);
+            padding: var(--spacing-md);
+            border-radius: var(--radius);
+            box-shadow: 0 2px 8px var(--shadow);
+        }
+        
+        .price-amount {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .price-period {
+            font-size: 1rem;
+            color: var(--text-secondary);
+        }
+        
+        .price-details {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+        
+        .calendar-container {
+            background-color: var(--surface);
+            border-radius: var(--radius);
+            padding: var(--spacing-md);
+            box-shadow: 0 2px 8px var(--shadow);
+        }
+        
+        .calendar-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .calendar-nav {
+            display: flex;
+            gap: var(--spacing-sm);
+        }
+        
+        .calendar-nav button {
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            color: var(--text-secondary);
+        }
+        
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 4px;
+        }
+        
+        .calendar-day-header {
+            text-align: center;
+            font-weight: 600;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            padding: 8px 0;
+        }
+        
+        .calendar-day {
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .calendar-day.available {
+            background-color: #E8F5E9;
+            color: #2E7D32;
+        }
+        
+        .calendar-day.partial {
+            background-color: #FFF8E1;
+            color: #FF8F00;
+        }
+        
+        .calendar-day.booked {
+            background-color: #FFEBEE;
+            color: #C62828;
+            cursor: not-allowed;
+        }
+        
+        .calendar-day.selected {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .price-comparison {
+            background-color: var(--surface);
+            border-radius: var(--radius);
+            padding: var(--spacing-md);
+            box-shadow: 0 2px 8px var(--shadow);
+        }
+        
+        .price-comparison h3 {
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .price-types {
+            display: flex;
+            justify-content: space-between;
+            margin-top: var(--spacing-sm);
+        }
+        
+        .price-type {
+            text-align: center;
+        }
+        
+        .price-type-label {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+        
+        .price-type-value {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        /* Photo Gallery */
+        .gallery-container {
+            position: relative;
+        }
+        
+        .gallery-main {
+            position: relative;
+            height: 400px;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .gallery-main img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .gallery-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(255, 255, 255, 0.8);
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 2px 8px var(--shadow);
+            z-index: 10;
+        }
+        
+        .gallery-prev {
+            left: var(--spacing-sm);
+        }
+        
+        .gallery-next {
+            right: var(--spacing-sm);
+        }
+        
+        .gallery-thumbnails {
+            display: flex;
+            gap: var(--spacing-sm);
+            overflow-x: auto;
+            padding-bottom: var(--spacing-sm);
+        }
+        
+        .gallery-thumbnail {
+            flex: 0 0 100px;
+            height: 80px;
+            border-radius: 6px;
+            overflow: hidden;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: var(--transition);
+        }
+        
+        .gallery-thumbnail.active {
+            border-color: var(--primary);
+        }
+        
+        .gallery-thumbnail img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .virtual-tour {
+            position: absolute;
+            bottom: var(--spacing-md);
+            right: var(--spacing-md);
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: var(--spacing-sm) var(--spacing-md);
+            border-radius: var(--radius);
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            font-weight: 600;
+            box-shadow: 0 2px 8px var(--shadow);
+            z-index: 10;
+        }
+        
+        /* Highlights */
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--spacing-md);
+        }
+        
+        .highlight-card {
+            background-color: var(--surface);
+            border-radius: var(--radius);
+            padding: var(--spacing-md);
+            text-align: center;
+            box-shadow: 0 2px 8px var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .highlight-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 12px var(--shadow);
+        }
+        
+        .highlight-icon {
+            font-size: 2rem;
+            margin-bottom: var(--spacing-sm);
+            color: var(--primary);
+        }
+        
+        .highlight-title {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        
+        /* Amenities */
+        .amenities-container {
+            background-color: var(--surface);
+            border-radius: var(--radius);
+            padding: var(--spacing-md);
+            box-shadow: 0 2px 8px var(--shadow);
+        }
+        
+        .amenities-filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--spacing-sm);
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .amenities-filter {
+            padding: 6px 12px;
+            background-color: var(--background);
+            border-radius: 20px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .amenities-filter.active {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .amenities-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .amenities-table th {
+            text-align: left;
+            padding: var(--spacing-sm);
+            border-bottom: 2px solid var(--border);
+            font-weight: 600;
+            color: var(--text-secondary);
+        }
+        
+        .amenities-table td {
+            padding: var(--spacing-sm);
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .amenities-table tr:last-child td {
+            border-bottom: none;
+        }
+        
+        .amenity-check {
+            color: var(--primary);
+            font-size: 1.2rem;
+        }
+        
+        .amenity-note {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+        
+        /* Neighborhood Guide */
+        .neighborhood-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-lg);
+        }
+        
+        .map-container {
+            background-color: var(--surface);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: 0 2px 8px var(--shadow);
+            height: 300px;
+            position: relative;
+        }
+        
+        .map-placeholder {
+            width: 100%;
+            height: 100%;
+            background-color: #E0E0E0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-secondary);
+        }
+        
+        .nearby-places {
+            background-color: var(--surface);
+            border-radius: var(--radius);
+            padding: var(--spacing-md);
+            box-shadow: 0 2px 8px var(--shadow);
+        }
+        
+        .nearby-places h3 {
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .place-list {
+            list-style: none;
+        }
+        
+        .place-item {
+            display: flex;
+            align-items: center;
+            padding: var(--spacing-sm) 0;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .place-item:last-child {
+            border-bottom: none;
+        }
+        
+        .place-icon {
+            margin-right: var(--spacing-sm);
+            color: var(--primary);
+        }
+        
+        .place-details {
+            flex: 1;
+        }
+        
+        .place-name {
+            font-weight: 600;
+        }
+        
+        .place-distance {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+        
+        .experiences-container {
+            margin-top: var(--spacing-lg);
+        }
+        
+        .experiences-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: var(--spacing-md);
+        }
+        
+        .experience-card {
+            background-color: var(--surface);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: 0 2px 8px var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .experience-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 12px var(--shadow);
+        }
+        
+        .experience-image {
+            height: 150px;
+            background-color: #E0E0E0;
+        }
+        
+        .experience-content {
+            padding: var(--spacing-md);
+        }
+        
+        .experience-title {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        
+        .experience-price {
+            color: var(--primary);
+            font-weight: 700;
+        }
+        
+        /* Host Profile */
+        .host-container {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+            background-color: var(--surface);
+            border-radius: var(--radius);
+            padding: var(--spacing-md);
+            box-shadow: 0 2px 8px var(--shadow);
+        }
+        
+        .host-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: #E0E0E0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--text-secondary);
+        }
+        
+        .host-info {
+            flex: 1;
+        }
+        
+        .host-name {
+            font-weight: 600;
+            font-size: 1.2rem;
+            margin-bottom: 4px;
+        }
+        
+        .host-stats {
+            display: flex;
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-sm);
+        }
+        
+        .host-stat {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+        
+        .host-actions {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-sm);
+        }
+        
+        /* Reviews */
+        .reviews-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .reviews-summary {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+        
+        .reviews-rating {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .reviews-count {
+            color: var(--text-secondary);
+        }
+        
+        .reviews-filters {
+            display: flex;
+            gap: var(--spacing-sm);
+        }
+        
+        .reviews-filter {
+            padding: 6px 12px;
+            background-color: var(--background);
+            border-radius: 20px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .reviews-filter.active {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .reviews-list {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-lg);
+        }
+        
+        .review-card {
+            background-color: var(--surface);
+            border-radius: var(--radius);
+            padding: var(--spacing-md);
+            box-shadow: 0 2px 8px var(--shadow);
+        }
+        
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .reviewer-info {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+        
+        .reviewer-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: #E0E0E0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+        }
+        
+        .reviewer-details {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .reviewer-name {
+            font-weight: 600;
+        }
+        
+        .review-date {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+        
+        .review-rating {
+            color: var(--primary);
+        }
+        
+        .review-content {
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .review-response {
+            background-color: var(--background);
+            border-radius: var(--radius);
+            padding: var(--spacing-sm);
+            margin-top: var(--spacing-sm);
+            font-size: 0.9rem;
+        }
+        
+        .review-response-header {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        
+        /* FAQs */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            background-color: var(--surface);
+            border-radius: var(--radius);
+            margin-bottom: var(--spacing-sm);
+            box-shadow: 0 2px 8px var(--shadow);
+            overflow: hidden;
+        }
+        
+        .faq-question {
+            padding: var(--spacing-md);
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .faq-question:hover {
+            background-color: var(--background);
+        }
+        
+        .faq-icon {
+            transition: var(--transition);
+        }
+        
+        .faq-answer {
+            padding: 0 var(--spacing-md);
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+        
+        .faq-item.active .faq-answer {
+            padding: var(--spacing-md);
+            max-height: 500px;
+        }
+        
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+        
+        /* Related Properties */
+        .properties-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: var(--spacing-md);
+        }
+        
+        .property-card {
+            background-color: var(--surface);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: 0 2px 8px var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .property-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 12px var(--shadow);
+        }
+        
+        .property-image {
+            height: 180px;
+            background-color: #E0E0E0;
+        }
+        
+        .property-content {
+            padding: var(--spacing-md);
+        }
+        
+        .property-title {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        
+        .property-location {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .property-amenities {
+            display: flex;
+            gap: var(--spacing-sm);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .property-amenity {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+        
+        .property-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .property-price {
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .property-rating {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 0.9rem;
+        }
+        
+        /* Sticky CTA */
+        .sticky-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--surface);
+            box-shadow: 0 -2px 10px var(--shadow);
+            padding: var(--spacing-md);
+            z-index: 100;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .sticky-cta.visible {
+            transform: translateY(0);
+        }
+        
+        .sticky-cta-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .sticky-cta-text {
+            font-weight: 600;
+        }
+        
+        .sticky-cta-actions {
+            display: flex;
+            gap: var(--spacing-sm);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--text-primary);
+            color: white;
+            padding: var(--spacing-xl) 0 var(--spacing-md);
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .footer-column h3 {
+            color: white;
+            margin-bottom: var(--spacing-sm);
+            font-size: 1.2rem;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: var(--spacing-xs);
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            text-decoration: none;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: var(--spacing-md);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: var(--spacing-sm);
+            margin-top: var(--spacing-sm);
+        }
+        
+        .social-link {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+        
+        .social-link:hover {
+            background-color: var(--primary);
+        }
+        
+        /* Responsive Design */
+        @media (min-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .hero {
+                height: 80vh;
+            }
+            
+            .hero-title {
+                font-size: 3rem;
+            }
+            
+            .booking-form {
+                flex-direction: row;
+                align-items: flex-end;
+            }
+            
+            .form-group {
+                flex: 1;
+            }
+            
+            .metrics-container {
+                grid-template-columns: repeat(4, 1fr);
+            }
+            
+            .highlights-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .neighborhood-container {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .properties-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .nav-links {
+                display: flex;
+            }
+            
+            .mobile-menu-btn {
+                display: none;
+            }
+            
+            .amenities-table {
+                display: table;
+            }
+            
+            .amenities-table tbody {
+                display: table-row-group;
+            }
+            
+            .amenities-table tr {
+                display: table-row;
+            }
+            
+            .amenities-table td {
+                display: table-cell;
+            }
+        }
+        
+        @media (min-width: 1024px) {
+            .hero-content {
+                text-align: left;
+                max-width: 1200px;
+                margin: 0 auto;
+                padding-left: var(--spacing-xl);
+                padding-right: var(--spacing-xl);
+            }
+            
+            .booking-module {
+                max-width: 600px;
+                margin-left: 0;
+            }
+            
+            .gallery-main {
+                height: 500px;
+            }
+            
+            .gallery-thumbnails {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                gap: var(--spacing-sm);
+            }
+            
+            .experiences-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">Coastal Escapes</div>
+            <nav class="nav-links">
+                <a href="#">Destinations</a>
+                <a href="#">Experiences</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="language-toggle">EN ▼</button>
+                <button class="sign-in-btn">Sign In</button>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Sunny Harbour Stay</h1>
+            <p class="hero-subtitle">Your Perfect Weekend Escape</p>
+            <p class="hero-subtitle">2BR • 1 Bath • 6 Guests — 5 min from waterfront & cafes</p>
+            
+            <div class="booking-module">
+                <form class="booking-form">
+                    <div class="form-group">
+                        <label for="checkin">Check-in</label>
+                        <input type="date" id="checkin" class="form-control" value="2023-06-16">
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout">Check-out</label>
+                        <input type="date" id="checkout" class="form-control" value="2023-06-18">
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Guests</label>
+                        <select id="guests" class="form-control">
+                            <option>1 Guest</option>
+                            <option>2 Guests</option>
+                            <option>3 Guests</option>
+                            <option>4 Guests</option>
+                            <option>5 Guests</option>
+                            <option selected>6 Guests</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn">Check Availability</button>
+                </form>
+                
+                <div class="trust-indicators">
+                    <div class="trust-indicator">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Instant confirmation</span>
+                    </div>
+                    <div class="trust-indicator">
+                        <i class="fas fa-undo"></i>
+                        <span>Free cancellation (48h)</span>
+                    </div>
+                    <div class="trust-indicator">
+                        <i class="fas fa-headset"></i>
+                        <span>24/7 support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Metrics -->
+    <section class="section">
+        <div class="container">
+            <div class="metrics-container">
+                <div class="metric-card">
+                    <div class="metric-value">248</div>
+                    <div class="metric-label">Nights booked this year</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">4.8</div>
+                    <div class="metric-label">Average rating</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">&lt;1hr</div>
+                    <div class="metric-label">Response time</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">8+</div>
+                    <div class="metric-label">Local experiences</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing & Availability -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Pricing & Availability</h2>
+            <div class="pricing-container">
+                <div class="price-display">
+                    <div>
+                        <div class="price-amount">$129</div>
+                        <div class="price-period">per night</div>
+                    </div>
+                    <div class="price-details">
+                        <div>Base rate: $110/night</div>
+                        <div>Cleaning fee: $45</div>
+                        <div>Taxes: $18</div>
+                        <div><a href="#" class="text-primary">View full pricing</a></div>
+                    </div>
+                </div>
+                
+                <div class="calendar-container">
+                    <div class="calendar-header">
+                        <h3>June 2023</h3>
+                        <div class="calendar-nav">
+                            <button><i class="fas fa-chevron-left"></i></button>
+                            <button><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="calendar-grid">
+                        <div class="calendar-day-header">Sun</div>
+                        <div class="calendar-day-header">Mon</div>
+                        <div class="calendar-day-header">Tue</div>
+                        <div class="calendar-day-header">Wed</div>
+                        <div class="calendar-day-header">Thu</div>
+                        <div class="calendar-day-header">Fri</div>
+                        <div class="calendar-day-header">Sat</div>
+                        
+                        <!-- Calendar days -->
+                        <div class="calendar-day booked">28</div>
+                        <div class="calendar-day booked">29</div>
+                        <div class="calendar-day booked">30</div>
+                        <div class="calendar-day booked">31</div>
+                        <div class="calendar-day available">1</div>
+                        <div class="calendar-day available">2</div>
+                        <div class="calendar-day available">3</div>
+                        <div class="calendar-day available">4</div>
+                        <div class="calendar-day available">5</div>
+                        <div class="calendar-day available">6</div>
+                        <div class="calendar-day available">7</div>
+                        <div class="calendar-day available">8</div>
+                        <div class="calendar-day available">9</div>
+                        <div class="calendar-day available">10</div>
+                        <div class="calendar-day available">11</div>
+                        <div class="calendar-day available">12</div>
+                        <div class="calendar-day available">13</div>
+                        <div class="calendar-day available">14</div>
+                        <div class="calendar-day partial">15</div>
+                        <div class="calendar-day selected">16</div>
+                        <div class="calendar-day selected">17</div>
+                        <div class="calendar-day available">18</div>
+                        <div class="calendar-day available">19</div>
+                        <div class="calendar-day available">20</div>
+                        <div class="calendar-day available">21</div>
+                        <div class="calendar-day available">22</div>
+                        <div class="calendar-day available">23</div>
+                        <div class="calendar-day available">24</div>
+                        <div class="calendar-day partial">25</div>
+                        <div class="calendar-day booked">26</div>
+                        <div class="calendar-day booked">27</div>
+                        <div class="calendar-day booked">28</div>
+                        <div class="calendar-day booked">29</div>
+                        <div class="calendar-day booked">30</div>
+                    </div>
+                </div>
+                
+                <div class="price-comparison">
+                    <h3>Price Comparison</h3>
+                    <div class="price-types">
+                        <div class="price-type">
+                            <div class="price-type-label">Weekend</div>
+                            <div class="price-type-value">$145/night</div>
+                        </div>
+                        <div class="price-type">
+                            <div class="price-type-label">Weekday</div>
+                            <div class="price-type-value">$110/night</div>
+                        </div>
+                        <div class="price-type">
+                            <div class="price-type-label">Weekly</div>
+                            <div class="price-type-value">$903/week</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Photo Gallery</h2>
+            <div class="gallery-container">
+                <div class="gallery-main">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Living room with ocean view">
+                    <button class="gallery-nav gallery-prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="gallery-nav gallery-next"><i class="fas fa-chevron-right"></i></button>
+                    <div class="virtual-tour">
+                        <i class="fas fa-vr-cardboard"></i>
+                        <span>3D Virtual Tour</span>
+                    </div>
+                </div>
+                <div class="gallery-thumbnails">
+                    <div class="gallery-thumbnail active">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Living room">
+                    </div>
+                    <div class="gallery-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Bedroom">
+                    </div>
+                    <div class="gallery-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Kitchen">
+                    </div>
+                    <div class="gallery-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Bathroom">
+                    </div>
+                    <div class="gallery-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Balcony">
+                    </div>
+                    <div class="gallery-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Exterior">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Why Book This Property</h2>
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="highlight-icon"><i class="fas fa-sun"></i></div>
+                    <div class="highlight-title">Beachfront Sunrise View</div>
+                    <p>Wake up to stunning ocean views from the comfort of your bed</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon"><i class="fas fa-wifi"></i></div>
+                    <div class="highlight-title">Fast Wi-Fi</div>
+                    <p>Work-friendly with high-speed internet perfect for remote workers</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon"><i class="fas fa-key"></i></div>
+                    <div class="highlight-title">Self Check-in</div>
+                    <p>Convenient keyless entry with smart lock system</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon"><i class="fas fa-parking"></i></div>
+                    <div class="highlight-title">Free Parking</div>
+                    <p>Dedicated parking space included with your stay</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon"><i class="fas fa-dog"></i></div>
+                    <div class="highlight-title">Pet-Friendly</div>
+                    <p>Bring your furry friends along for the adventure</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon"><i class="fas fa-utensils"></i></div>
+                    <div class="highlight-title">Fully Equipped Kitchen</div>
+                    <p>Cook your favorite meals with modern appliances</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Amenities & Features</h2>
+            <div class="amenities-container">
+                <div class="amenities-filters">
+                    <div class="amenities-filter active">All</div>
+                    <div class="amenities-filter">Basic</div>
+                    <div class="amenities-filter">Kitchen</div>
+                    <div class="amenities-filter">Work & Office</div>
+                    <div class="amenities-filter">Family</div>
+                    <div class="amenities-filter">Bathroom</div>
+                    <div class="amenities-filter">Outdoor</div>
+                </div>
+                
+                <table class="amenities-table">
+                    <thead>
+                        <tr>
+                            <th>Amenity</th>
+                            <th>Included</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Wi-Fi</td>
+                            <td><i class="fas fa-check amenity-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Air Conditioning</td>
+                            <td><i class="fas fa-check amenity-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Heating</td>
+                            <td><i class="fas fa-check amenity-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>TV</td>
+                            <td><i class="fas fa-check amenity-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Kitchen</td>
+                            <td><i class="fas fa-check amenity-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Dishwasher</td>
+                            <td><i class="fas fa-check amenity-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Microwave</td>
+                            <td><i class="fas fa-check amenity-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Refrigerator</td>
+                            <td><i class="fas fa-check amenity-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Dedicated Workspace</td>
+                            <td><i class="fas fa-check amenity-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Pets Allowed</td>
+                            <td><i class="fas fa-check amenity-check"></i> <span class="amenity-note">(+$20/night)</span></td>
+                        </tr>
+                        <tr>
+                            <td>Washer</td>
+                            <td><i class="fas fa-check amenity-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Dryer</td>
+                            <td><i class="fas fa-check amenity-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Balcony</td>
+                            <td><i class="fas fa-check amenity-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Parking</td>
+                            <td><i class="fas fa-check amenity-check"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neighborhood Guide -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Neighborhood Guide</h2>
+            <div class="neighborhood-container">
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marker-alt"></i> Interactive Map
+                    </div>
+                </div>
+                
+                <div class="nearby-places">
+                    <h3>What's Nearby</h3>
+                    <ul class="place-list">
+                        <li class="place-item">
+                            <div class="place-icon"><i class="fas fa-coffee"></i></div>
+                            <div class="place-details">
+                                <div class="place-name">Harbour Coffee Co.</div>
+                                <div class="place-distance">5 min walk</div>
+                            </div>
+                        </li>
+                        <li class="place-item">
+                            <div class="place-icon"><i class="fas fa-utensils"></i></div>
+                            <div class="place-details">
+                                <div class="place-name">The Seafood Shack</div>
+                                <div class="place-distance">7 min walk</div>
+                            </div>
+                        </li>
+                        <li class="place-item">
+                            <div class="place-icon"><i class="fas fa-tree"></i></div>
+                            <div class="place-details">
+                                <div class="place-name">Waterfront Park</div>
+                                <div class="place-distance">3 min walk</div>
+                            </div>
+                        </li>
+                        <li class="place-item">
+                            <div class="place-icon"><i class="fas fa-shopping-bag"></i></div>
+                            <div class="place-details">
+                                <div class="place-name">Harbour Market</div>
+                                <div class="place-distance">10 min walk</div>
+                            </div>
+                        </li>
+                        <li class="place-item">
+                            <div class="place-icon"><i class="fas fa-ship"></i></div>
+                            <div class="place-details">
+                                <div class="place-name">Ferry Terminal</div>
+                                <div class="place-distance">12 min walk</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="experiences-container">
+                <h3 class="section-title">Local Experiences</h3>
+                <div class="experiences-grid">
+                    <div class="experience-card">
+                        <div class="experience-image" style="background-image: url('https://images.unsplash.com/photo-1544787219-7f47ccb76574?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80');"></div>
+                        <div class="experience-content">
+                            <div class="experience-title">Sunset Picnic Setup</div>
+                            <p>Beach picnic with local treats</p>
+                            <div class="experience-price">$45</div>
+                        </div>
+                    </div>
+                    <div class="experience-card">
+                        <div class="experience-image" style="background-image: url('https://images.unsplash.com/photo-1545558014-8692077e9b5c?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80');"></div>
+                        <div class="experience-content">
+                            <div class="experience-title">Guided Bike Tour</div>
+                            <p>Explore hidden coastal gems</p>
+                            <div class="experience-price">$35/person</div>
+                        </div>
+                    </div>
+                    <div class="experience-card">
+                        <div class="experience-image" style="background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80');"></div>
+                        <div class="experience-content">
+                            <div class="experience-title">Local Food Tour</div>
+                            <p>Taste the best of Sunny Harbour</p>
+                            <div class="experience-price">$65/person</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Host Profile -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Meet Your Host</h2>
+            <div class="host-container">
+                <div class="host-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="host-info">
+                    <div class="host-name">Sarah Johnson</div>
+                    <p>Local hospitality expert with 8+ years hosting experience. I love sharing the hidden gems of Sunny Harbour with my guests!</p>
+                    <div class="host-stats">
+                        <div class="host-stat">
+                            <i class="fas fa-check-circle"></i>
+                            <span>98% Response rate</span>
+                        </div>
+                        <div class="host-stat">
+                            <i class="fas fa-clock"></i>
+                            <span>Response time: &lt;1hr</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="host-actions">
+                    <button class="btn">Message Host</button>
+                    <button class="btn btn-secondary">View Profile</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section">
+        <div class="container">
+            <div class="reviews-header">
+                <div class="reviews-summary">
+                    <div class="reviews-rating">4.8</div>
+                    <div>
+                        <div class="reviews-count">(124 reviews)</div>
+                        <div class="trust-indicators">
+                            <i class="fas fa-star text-primary"></i>
+                            <i class="fas fa-star text-primary"></i>
+                            <i class="fas fa-star text-primary"></i>
+                            <i class="fas fa-star text-primary"></i>
+                            <i class="fas fa-star-half-alt text-primary"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="reviews-filters">
+                    <div class="reviews-filter active">Most Recent</div>
+                    <div class="reviews-filter">Highest Rating</div>
+                </div>
+            </div>
+            
+            <div class="reviews-list">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="reviewer-details">
+                                <div class="reviewer-name">Michael T.</div>
+                                <div class="review-date">May 2023</div>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>Amazing stay! The view from the balcony was breathtaking, especially at sunrise. The apartment was spotless and had everything we needed. Sarah was a fantastic host - responsive and helpful. We'll definitely be back!</p>
+                    </div>
+                    <div class="review-response">
+                        <div class="review-response-header">Host Response:</div>
+                        <p>Thank you so much, Michael! I'm thrilled you enjoyed your stay and the sunrise views. You're always welcome back anytime!</p>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="reviewer-details">
+                                <div class="reviewer-name">Jennifer L.</div>
+                                <div class="review-date">April 2023</div>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>Perfect location for our family getaway. The apartment was spacious, clean, and well-equipped. The kids loved being so close to the beach and park. Sarah provided great local recommendations. Highly recommend!</p>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="reviewer-details">
+                                <div class="reviewer-name">David R.</div>
+                                <div class="review-date">March 2023</div>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>Great place for a remote work trip. The internet was fast and reliable, and the dedicated workspace was comfortable. The location is fantastic - close to cafes and the waterfront. Only minor issue was the street noise at night, but overall a great experience.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: var(--spacing-lg);">
+                <button class="btn btn-secondary">View All Reviews</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What are the check-in and check-out times?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Check-in is from 3:00 PM to 8:00 PM. Check-out is before 11:00 AM. Early check-in and late check-out may be available upon request, subject to availability.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is the cancellation policy?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Free cancellation up to 48 hours before check-in. Cancellations made less than 48 hours before check-in are non-refundable. In case of extenuating circumstances, please contact the host directly.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is parking available?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, one dedicated parking space is included with your stay at no additional cost. The parking space is located directly behind the building.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Are pets allowed?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Pets are welcome! There is an additional fee of $20 per night per pet. Please inform us in advance if you plan to bring a pet so we can prepare accordingly.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What payment methods are accepted?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We accept all major credit cards (Visa, Mastercard, American Express), debit cards, and digital wallets like Apple Pay and Google Pay. Payment is processed securely through our booking platform.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Properties -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">More Stays You Might Like</h2>
+            <div class="properties-grid">
+                <div class="property-card">
+                    <div class="property-image" style="background-image: url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80');"></div>
+                    <div class="property-content">
+                        <div class="property-title">Seaside Cottage</div>
+                        <div class="property-location">Sunny Harbour</div>
+                        <div class="property-amenities">
+                            <div class="property-amenity"><i class="fas fa-bed"></i> 1BR</div>
+                            <div class="property-amenity"><i class="fas fa-bath"></i> 1BA</div>
+                            <div class="property-amenity"><i class="fas fa-users"></i> 2 Guests</div>
+                        </div>
+                        <div class="property-footer">
+                            <div class="property-price">$99/night</div>
+                            <div class="property-rating">
+                                <i class="fas fa-star"></i> 4.7
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="property-card">
+                    <div class="property-image" style="background-image: url('https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80');"></div>
+                    <div class="property-content">
+                        <div class="property-title">Harbour View Loft</div>
+                        <div class="property-location">Sunny Harbour</div>
+                        <div class="property-amenities">
+                            <div class="property-amenity"><i class="fas fa-bed"></i> 2BR</div>
+                            <div class="property-amenity"><i class="fas fa-bath"></i> 2BA</div>
+                            <div class="property-amenity"><i class="fas fa-users"></i> 4 Guests</div>
+                        </div>
+                        <div class="property-footer">
+                            <div class="property-price">$149/night</div>
+                            <div class="property-rating">
+                                <i class="fas fa-star"></i> 4.9
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="property-card">
+                    <div class="property-image" style="background-image: url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80');"></div>
+                    <div class="property-content">
+                        <div class="property-title">Beachfront Villa</div>
+                        <div class="property-location">Sunny Harbour</div>
+                        <div class="property-amenities">
+                            <div class="property-amenity"><i class="fas fa-bed"></i> 3BR</div>
+                            <div class="property-amenity"><i class="fas fa-bath"></i> 2BA</div>
+                            <div class="property-amenity"><i class="fas fa-users"></i> 6 Guests</div>
+                        </div>
+                        <div class="property-footer">
+                            <div class="property-price">$189/night</div>
+                            <div class="property-rating">
+                                <i class="fas fa-star"></i> 4.8
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: var(--spacing-lg);">
+                <button class="btn btn-secondary">View All Properties</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky CTA -->
+    <div class="sticky-cta" id="stickyCta">
+        <div class="container sticky-cta-content">
+            <div class="sticky-cta-text">Ready to book? Dates are filling fast.</div>
+            <div class="sticky-cta-actions">
+                <button class="btn">Book Now</button>
+                <button class="btn btn-secondary">Contact Host</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Coastal Escapes</h3>
+                    <p>Feel local. Stay easy. Discover the perfect staycation destination with our curated collection of unique properties.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Destinations</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Sunny Harbour</a></li>
+                        <li><a href="#">Oceanview</a></li>
+                        <li><a href="#">Coastal Bay</a></li>
+                        <li><a href="#">Seaside Town</a></li>
+                        <li><a href="#">Beachfront</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Travel Guides</a></li>
+                        <li><a href="#">Local Experiences</a></li>
+                        <li><a href="#">Host Resources</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Coastal Escapes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Sticky CTA on scroll
+        window.addEventListener('scroll', function() {
+            const stickyCta = document.getElementById('stickyCta');
+            if (window.scrollY > 500) {
+                stickyCta.classList.add('visible');
+            } else {
+                stickyCta.classList.remove('visible');
+            }
+        });
+
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const faqItem = question.parentElement;
+                faqItem.classList.toggle('active');
+            });
+        });
+
+        // Gallery Navigation
+        const galleryMain = document.querySelector('.gallery-main img');
+        const galleryThumbnails = document.querySelectorAll('.gallery-thumbnail');
+        
+        galleryThumbnails.forEach(thumbnail => {
+            thumbnail.addEventListener('click', () => {
+                // Remove active class from all thumbnails
+                galleryThumbnails.forEach(t => t.classList.remove('active'));
+                
+                // Add active class to clicked thumbnail
+                thumbnail.classList.add('active');
+                
+                // Update main image
+                const imgSrc = thumbnail.querySelector('img').src;
+                galleryMain.src = imgSrc.replace('w=300&q=80', 'w=1200&q=80');
+            });
+        });
+
+        // Calendar Navigation
+        const calendarNavButtons = document.querySelectorAll('.calendar-nav button');
+        calendarNavButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // In a real implementation, this would navigate to previous/next month
+                console.log('Calendar navigation clicked');
+            });
+        });
+
+        // Amenity Filters
+        const amenityFilters = document.querySelectorAll('.amenities-filter');
+        amenityFilters.forEach(filter => {
+            filter.addEventListener('click', () => {
+                // Remove active class from all filters
+                amenityFilters.forEach(f => f.classList.remove('active'));
+                
+                // Add active class to clicked filter
+                filter.classList.add('active');
+                
+                // In a real implementation, this would filter the amenities table
+                console.log('Filter clicked:', filter.textContent);
+            });
+        });
+
+        // Review Filters
+        const reviewFilters = document.querySelectorAll('.reviews-filter');
+        reviewFilters.forEach(filter => {
+            filter.addEventListener('click', () => {
+                // Remove active class from all filters
+                reviewFilters.forEach(f => f.classList.remove('active'));
+                
+                // Add active class to clicked filter
+                filter.classList.add('active');
+                
+                // In a real implementation, this would sort the reviews
+                console.log('Review filter clicked:', filter.textContent);
+            });
+        });
+
+        // Booking Form
+        const bookingForm = document.querySelector('.booking-form');
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form values
+            const checkin = document.getElementById('checkin').value;
+            const checkout = document.getElementById('checkout').value;
+            const guests = document.getElementById('guests').value;
+            
+            // In a real implementation, this would submit to a booking system
+            console.log('Booking submitted:', { checkin, checkout, guests });
+            
+            // Show confirmation (in a real app, this would redirect to a booking page)
+            alert('Checking availability for your dates...');
+        });
+
+        // Simulate page load performance optimization
+        window.addEventListener('load', () => {
+            // In a real implementation, this would be where you initialize lazy loading
+            console.log('Page loaded successfully');
+        });
+    </script>
+</body>
+</html>
